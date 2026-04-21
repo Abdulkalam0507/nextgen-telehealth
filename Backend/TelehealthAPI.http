@@ -1,0 +1,6 @@
+@TelehealthAPI_HostAddress = http://localhost:5089
+
+GET {{TelehealthAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
